@@ -4,7 +4,7 @@
 # Given an array of integers, find the element that appears more than n / 2 times.
 
 # You can assume that such an element always exists.
-numbers = [3, 3, 4, 2,2, 2,2,2,2, 3, 3, 3]
+numbers = [3, 3, 4, 2, 3, 3, 3]
 n = len(numbers)
 count = {}
 for i in numbers:
@@ -13,5 +13,9 @@ for i in numbers:
     else:             
         count[i] = 1
 
-if count[i] > n/2:
-    print(i)
+for i in count:
+    if count[i] > n/2:
+        print(i)
+        break
+else:
+    print("Такого нема")
