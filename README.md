@@ -6,4 +6,6 @@ Own projects for practice
   
   pandas learning
 - 🗁 Streak_app
-  
+
+## 🗁 Streak_app
+- sql
