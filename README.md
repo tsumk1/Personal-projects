@@ -5,7 +5,7 @@ Own projects for practice
 - 🗁 pandasDict
   
   pandas learning
-- 🗁 Streak_app
+## Streak_app
+- Streak_app
 
-## 🗁 Streak_app
-- sql
+## SQL 
