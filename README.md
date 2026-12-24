@@ -9,3 +9,6 @@ Own projects for practice
 - Streak_app
 
 ## SQL 
+
+## n-kyu 
+Tasks from Codewars. SQL/Python
