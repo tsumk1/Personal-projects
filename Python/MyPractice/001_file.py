@@ -1,3 +1,4 @@
+# РІД ФАЙЛ ПАЙТОН БАМ БАМ БАМ 
 file = open('file1.txt', 'w') # w - write
 file.write('\nHellooooo')
 
